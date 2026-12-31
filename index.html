@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Muhammad Chaesa Pratama</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <a class="brand" href="#beranda">MyPortofo.com</a>
+        <button id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="menu">Menu</button>
+        <nav id="menu">
+            <a href="#keahlian">Keahlian</a>
+            <a href="#proyek">Proyek</a>
+            <a href="#kontak">Kontak</a>
+            <button id="themeBtn">Mode Gelap</button>
+        </nav>
+    </header>
+    <main>
+        <section id="beranda" class="hero">
+            <div>
+                <h1>Halo, Selamat Datang di Website Portofolio Saya</h1>
+                <p>Nama saya Muhammad Chaesa Pratama,
+                    Saya adalah salah satu Mahasiswa Informatika di Universitas Teknologi Yogyakarta.
+                    Saya sedang mempelajari lebih detail cara membuat website yang responsif.</p>
+                <a class="btn" href="#kontak">Hubungi Saya</a>
+            </div>
+            <img src="assets/fotoku2.jpeg" alt="Foto Diriku" width="400" height="400">
+        </section>
+
+        <section id="keahlian">
+            <h2>Keahlian</h2>
+            <div class="grid">
+                <article>
+                    <h3>HTML</h3>
+                    <p>Membuat web sederhana dengan HTML</p>
+                </article>
+                <article>
+                    <h3>Python</h3>
+                    <p>Membuat program dengan bahasa Python</p>
+                </article>
+                <article>
+                    <h3>Database</h3>
+                    <p>Membuat database dengan MySQL dan PostgreSQL</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="proyek">
+            <h2>Cuplikan Proyek</h2>
+            <div class="tabs">
+                <button data-filter="semua" aria-pressed="true">Semua</button>
+                <button data-filter="web" aria-pressed="false">Web</button>
+                <button data-filter="desain" aria-pressed="false">Desain</button>
+            </div>
+            <div class="grid">
+                <article class="proyek" data-type="web">
+                    <img src="assets/web-login.png" alt="Web login">
+                    <h3>Antarmuka Login</h3>
+                    <p>Laravel</p>
+                </article>
+                <article class="proyek" data-type="web">
+                    <img src="assets/web-blog.png" alt="Web blog">
+                    <h3>Blog</h3>
+                    <p>HTML, Laravel, Tailwind</p>
+                </article>
+                <article class="proyek" data-type="desain">
+                    <img src="assets/website-top-up.png" alt="Desain web top up">
+                    <h3>Desain Web Top Up</h3>
+                    <p>Figma</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="faq">
+            <h2>Pertanyaan Umum</h2>
+            <details>
+                <summary>Apakah menerima proyek?</summary>
+                <p>Untuk saat ini saya belum membuka proyek umum, dikarenakan masih mempelajari lebih lanjut
+                    tentang struktur HTML</p>
+            </details>
+            <details>
+                <summary>Tools apa saja yang digunakan?</summary>
+                <p>Saya menggunakan Visual Studio Code dan Antigravity untuk membuat kode program, sementara Figma untuk
+                    mendesain web</p>
+            </details>
+            <details>
+                <summary>Bahasa pemrograman apa saja yang digunakan?</summary>
+                <p>Saya menggunakan bahasa pemrograman seperti Python, PHP, dan JavaScript untuk keperluan tugas</p>
+            </details>
+        </section>
+
+        <section id="kontak">
+            <h2>Kirim Pesan</h2>
+            <p>Kritik dan saran dapat disampaikan melalui pesan.</p>
+            <form id="form" novalidate>
+                <label for="nama">Nama</label>
+                <input id="nama" autocomplete="name">
+                <small id="namaErr"></small>
+                <label for="email">Email</label>
+                <input id="email" type="email" autocomplete="email">
+                <small id="emailErr"></small>
+                <label for="isi">Pesan</label>
+                <textarea id="isi" rows="4"></textarea>
+                <small id="isiErr"></small>
+                <button class="btn" type="submit">Kirim Pesan</button>
+                <p id="sukses" role="status"></p>
+            </form>
+        </section>
+    </main>
+    <footer class="site">
+        <p>Hak Cipta &copy; 2026, Muhammad Chaesa Pratama</p>
+        <p><a href="https://www.instagram.com/chaesaprtmaa_" target="_blank" rel="noopener">Instagram Saya</a>
+            <a href="https://github.com/muhammadchaesapratama" target="_blank" rel="noopener">Github Saya</a>
+            <a href="https://www.linkedin.com/in/muhammad-chaesa-pratama" target="_blank" rel="noopener">LinkedIn
+                Saya</a>
+        </p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
